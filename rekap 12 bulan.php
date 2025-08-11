@@ -11,7 +11,7 @@ $conn = new mysqli("localhost", "root", "", "syariah_db");
 $santri = $conn->query("SELECT * FROM santri_putra");
 
 // Daftar nama bulan
-$bulan_array = ['januari','februari','maret','april','mei','juni','juli','agustus','september','oktober','november','desember'];
+$bulan_array = ['juli','agustus','september','oktober','november','desember','januari','februari','maret','april','mei','juni'];
 ?>
 
 <!DOCTYPE html>
